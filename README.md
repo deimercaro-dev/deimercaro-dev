@@ -1,47 +1,63 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-dark.svg" alt="Deimer Caro. Full-stack developer building with applied AI, on the way to machine learning." width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" alt="Deimer Caro, full-stack developer. An orchid drawn with small strokes opens next to the name." width="100%">
 </picture>
 
-I'm a full-stack developer from Bucaramanga, Colombia. I build web and desktop apps, and I'm learning machine learning and English in public. Open to remote work.
+I'm a full-stack developer from Bucaramanga, Colombia. I build web and desktop apps, and I work with applied AI. I'm learning machine learning and English in public. **Open to remote work.**
 
-[LinkedIn](https://www.linkedin.com/in/deimer-caro-87141b403/) · [Instagram](https://www.instagram.com/deimercaro.dev/) · [TikTok](https://www.tiktok.com/@deimercaro.dev) · [Español](#en-español)
+<p>
+<a href="https://www.linkedin.com/in/deimer-caro-87141b403/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="32%"></a>
+<a href="https://www.instagram.com/deimercaro.dev/"><img src="./assets/contact-instagram.svg" alt="Instagram" width="32%"></a>
+<a href="https://www.tiktok.com/@deimercaro.dev"><img src="./assets/contact-tiktok.svg" alt="TikTok" width="32%"></a>
+</p>
 
-### Selected work
+[Leer en español](#en-español)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/deimercaro-dev/javaquest"><img src="./assets/javaquest.png" alt="JavaQuest home page with a Java code sample"></a>
-<b><a href="https://github.com/deimercaro-dev/javaquest">JavaQuest</a></b> · <a href="https://javaquest-gamma.vercel.app/en">live demo</a><br>
-Learn Java without installing Java: 30 lessons in Spanish and English, and a compiler that runs in the browser.<br>
-<sub>Next.js, TypeScript, WebAssembly</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/deimercaro-dev/sica-rbac-desktop"><img src="./assets/sica.png" alt="SICA board with today's visits by status"></a>
-<b><a href="https://github.com/deimercaro-dev/sica-rbac-desktop">SICA</a></b> · <a href="https://github.com/deimercaro-dev/sica-rbac-desktop/releases">installers</a><br>
-Access control for a business complex: roles, online approvals, live alerts and an audit log nobody can edit.<br>
-<sub>Java 21, JavaFX, MySQL</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/deimercaro-dev/c4-ai"><img src="./assets/c4.png" alt="Terminal report of an accepted repair"></a>
-<b><a href="https://github.com/deimercaro-dev/c4-ai">C4 AI</a></b><br>
-An agent that repairs another agent, then proves the fix broke nothing. Built with <a href="https://github.com/santiagosanabria-1">@santiagosanabria-1</a>.<br>
-<sub>Python, TypeScript, Grok</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/deimercaro-dev/rag-groq-portfolio"><img src="./assets/rag.png" alt="RAG-AI answering a question with its sources listed below"></a>
-<b><a href="https://github.com/deimercaro-dev/rag-groq-portfolio">RAG-AI</a></b><br>
-A software assistant that cites its sources and declines anything off topic.<br>
-<sub>Python, FastAPI, React, pgvector</sub>
-</td>
-</tr>
-</table>
+<img src="./assets/screens.svg" alt="A moving wall of real screens from JavaQuest, SICA, C4 AI, RAG-AI and Cine Animations" width="100%">
 
-Also in Rust: a [Game Boy Advance emulator](https://github.com/deimercaro-dev/GBA-emulator-console) and a [NES emulator](https://github.com/deimercaro-dev/replica-NES) for desktop and web, each built around an open source core.
+## JavaQuest
 
-### En español
+Learn Java in your browser, in Spanish and English. It has 30 lessons and a playground that compiles your code on your own machine.
 
-Soy desarrollador full-stack de Bucaramanga, Colombia. Construyo aplicaciones web y de escritorio, y aprendo machine learning e inglés en público. Disponible para trabajo remoto.
+**[Try the live demo](https://javaquest-gamma.vercel.app/en)** · [Code](https://github.com/deimercaro-dev/javaquest) · Next.js, TypeScript, WebAssembly
+
+<a href="https://github.com/deimercaro-dev/javaquest"><img src="./assets/javaquest.svg" alt="Your Java code goes through javac, TeaVM and WebAssembly, then your own browser prints the result." width="100%"></a>
+
+## SICA
+
+A desktop app that controls who enters and leaves a business complex. It has roles, live approvals and an audit log the app can't change.
+
+**[Download the installers](https://github.com/deimercaro-dev/sica-rbac-desktop/releases/latest)** · [Code](https://github.com/deimercaro-dev/sica-rbac-desktop) · Java 21, JavaFX, MySQL
+
+<a href="https://github.com/deimercaro-dev/sica-rbac-desktop"><img src="./assets/sica.svg" alt="The front desk asks, the company approves and the guest enters. The audit log records each step." width="100%"></a>
+
+## C4 AI
+
+It repairs a broken AI agent, then proves the repair broke nothing else. Built with [Santiago Sanabria](https://github.com/santiagosanabria-1) for Reto Agente 2026.
+
+**[See the code](https://github.com/deimercaro-dev/c4-ai)** · Python, TypeScript, Grok
+
+<a href="https://github.com/deimercaro-dev/c4-ai"><img src="./assets/c4.svg" alt="One of six cases fails. Grok writes a new prompt, the same six cases run again, and the fix is accepted because all of them pass." width="100%"></a>
+
+## RAG-AI
+
+An assistant for software questions. It shows its sources and declines anything off topic.
+
+**[Try the live demo](https://rag-groq-portfolio.onrender.com)** (the first answer can take up to a minute) · [Code](https://github.com/deimercaro-dev/rag-groq-portfolio) · Python, FastAPI, React, pgvector
+
+<a href="https://github.com/deimercaro-dev/rag-groq-portfolio"><img src="./assets/rag.svg" alt="A question passes a topic check, searches 185 fragments and returns an answer with its sources." width="100%"></a>
+
+## Also in Rust
+
+A [Game Boy Advance emulator](https://github.com/deimercaro-dev/GBA-emulator-console) and a [NES emulator](https://github.com/deimercaro-dev/replica-NES), for desktop and web. Each one is built around an open source core.
+
+## En español
+
+Soy desarrollador full-stack de Bucaramanga, Colombia. Construyo aplicaciones web y de escritorio, y trabajo con IA aplicada. Aprendo machine learning e inglés en público. **Disponible para trabajo remoto.**
+
+- **[JavaQuest](https://github.com/deimercaro-dev/javaquest):** aprende Java en el navegador, con 30 lecciones y un editor que compila en tu equipo. [Pruébalo](https://javaquest-gamma.vercel.app/es).
+- **[SICA](https://github.com/deimercaro-dev/sica-rbac-desktop):** controla quién entra y sale de un complejo empresarial, con aprobaciones en vivo.
+- **[C4 AI](https://github.com/deimercaro-dev/c4-ai):** repara un agente de IA y demuestra que el arreglo no rompió nada.
+- **[RAG-AI](https://github.com/deimercaro-dev/rag-groq-portfolio):** responde sobre desarrollo de software y muestra sus fuentes.
+
+Escríbeme por [LinkedIn](https://www.linkedin.com/in/deimer-caro-87141b403/), [Instagram](https://www.instagram.com/deimercaro.dev/) o [TikTok](https://www.tiktok.com/@deimercaro.dev).
